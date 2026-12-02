@@ -1,147 +1,204 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Troop & Pack 312 · Holy Rosary · Evansville, IN</title>
-  <meta name="description" content="Official landing page for Cub Scout Pack 312 and Troop 312, Holy Rosary Catholic Church, Evansville, Indiana." />
-  <meta property="og:title" content="Troop & Pack 312 · Holy Rosary · Evansville, IN" />
-  <meta property="og:description" content="Join Scouting in Evansville! Find links for Pack 312 and Troop 312: applications, Facebook pages, and contact emails." />
-  <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#003f87" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173343">
+  <meta name="description" content="Explore Cub Scout Pack 312 (grades K–5) and Troop 312 (grades 6–12) at Holy Rosary in Evansville, Indiana. Find adventures, make friends, and learn how to join.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Scouting at Holy Rosary | Pack & Troop 312">
+  <meta property="og:description" content="Big adventures start here. Find your place in Cub Scout Pack 312 or Troop 312 in Evansville, Indiana.">
+  <meta property="og:url" content="https://www.scouts312.org/">
+  <link rel="canonical" href="https://www.scouts312.org/">
+  <title>Pack &amp; Troop 312 | Scouting at Holy Rosary · Evansville</title>
   <style>
-    :root {
-      --bg: #f6f8fb;
-      --card: #ffffff;
-      --text: #0f172a; /* slate-900 */
-      --muted: #475569; /* slate-600 */
-      --brand: #003f87; /* scouting navy */
-      --brand-2: #00693e; /* scouting green */
-      --gold: #ffb81c; /* scouting gold */
-      --ring: rgba(0,63,135,.25);
-    }
-    * { box-sizing: border-box; }
-    html, body { height: 100%; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: var(--bg); color: var(--text); }
-    a { color: inherit; text-decoration: none; }
-    .container { max-width: 1000px; margin: 0 auto; padding: 24px; }
-    .hero { text-align: center; padding: 32px 12px 12px; }
-    .title { font-size: clamp(28px, 5vw, 44px); line-height: 1.1; margin: 0 0 8px; }
-    .subtitle { font-size: clamp(16px, 2.5vw, 20px); color: var(--muted); margin: 0 0 24px; }
-    .grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
-    @media (min-width: 820px) { .grid { grid-template-columns: 1fr 1fr; } }
-    .card { background: var(--card); border-radius: 16px; padding: 22px; box-shadow: 0 6px 24px rgba(0,0,0,.06); border: 1px solid #e5e7eb; }
-    .card h2 { margin: 0 0 8px; font-size: 24px; }
-    .meta { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
-    .actions { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 12px; }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 12px 14px; border-radius: 12px; font-weight: 600; border: 1px solid #dbe2ea; background: #fff; transition: transform .06s ease, box-shadow .2s ease, border-color .2s ease; }
-    .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(10,77,146,.12); border-color: #cbd5e1; }
-    .btn.primary { background: var(--brand); color: #fff; border-color: transparent; }
-    .btn.primary:hover { box-shadow: 0 10px 28px var(--ring); }
-    .btn.alt { background: var(--gold); color: #1f2937; border-color: transparent; }
-    .row { display: flex; align-items: center; gap: 10px; }
-    .badge { font-size: 12px; font-weight: 700; color: #3a2a00; background: #fff3cc; border: 1px solid #ffe08a; padding: 4px 8px; border-radius: 999px; }
-    .footer { text-align: center; color: var(--muted); font-size: 13px; margin: 28px 0 8px; }
-    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 1px, 1px); white-space: nowrap; border: 0; }
-    .logo-shield { width: 54px; height: 54px; border-radius: 12px; background: conic-gradient(from 200deg at 60% 40%, #003f87, #003f87 40%, #00693e 0 70%, #ffb81c 0 100%); box-shadow: inset 0 0 0 2px rgba(255,255,255,.6), 0 4px 16px rgba(0,0,0,.12); position: relative; }
-    .logo-shield::after { content: ""; position: absolute; inset: 6px; border-radius: 10px; background: rgba(255,255,255,.14); }
-    .logo-shield .fleur { position: absolute; inset: 8px; }
-    header .row { justify-content: center; }
-    .orgline { font-size: 14px; color: var(--muted); }
-    .pillbar { display: inline-flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin: 12px 0 0; }
-    .pill { background: #e6edf8; color: var(--brand); border: 1px solid #c7d9f6; padding: 6px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
-    .small { font-size: 12px; }
-    .sep { height: 1px; background: #e5e7eb; margin: 18px 0; }
-    .contact { display: inline-flex; align-items: center; gap: 8px; }
-    .copy { cursor: pointer; padding: 6px 10px; border-radius: 8px; border: 1px dashed #cbd5e1; background: #fff; font-size: 12px; }
+    :root { --ink:#142e3b; --dark:#173343; --deep:#0e2936; --green:#226451; --gold:#f2b754; --paper:#fbfaf6; --cream:#f3f0e6; --border:#dedfd6; --quiet:#536a71; --white:#fff; }
+    *,*::before,*::after { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:84px; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; line-height:1.55; -webkit-font-smoothing:antialiased; }
+    a { color:inherit; }
+    a:focus-visible, summary:focus-visible { outline:3px solid #f7b44b; outline-offset:4px; border-radius:4px; }
+    .wrap { width:min(1150px,calc(100% - 48px)); margin-inline:auto; }
+    .topbar { background:var(--deep); color:#dce8e6; font-size:.77rem; letter-spacing:.06em; font-weight:650; }
+    .topbar .wrap { display:flex; justify-content:space-between; gap:16px; align-items:center; padding-block:8px; }
+    .topbar a { text-decoration:none; color:#f6cd7b; }
+    .header { background:#fff; border-bottom:1px solid #eaece6; }
+    .header .wrap { display:flex; align-items:center; justify-content:space-between; gap:18px; padding-block:18px; }
+    .brand { display:flex; align-items:center; gap:12px; text-decoration:none; min-width:0; }
+    .brand-mark { width:45px; height:45px; display:grid; place-items:center; border-radius:14px; background:#173343; color:#ffcf75; flex:none; }
+    .brand-mark svg { width:27px; height:27px; }
+    .brand-wordmark { display:grid; line-height:1.08; gap:5px; }
+    .brand-wordmark strong { font-size:1.2rem; letter-spacing:-.025em; }
+    .brand-wordmark span { font-size:.66rem; font-weight:800; letter-spacing:.13em; color:#63777e; text-transform:uppercase; }
+    .nav { display:flex; align-items:center; gap:25px; font-weight:700; font-size:.9rem; }
+    .nav>a { text-decoration:none; }
+    .nav>a:not(.nav-contact):hover { color:var(--green); }
+    .nav-contact { background:var(--ink); color:white; padding:10px 17px; border-radius:100px; }
+    .nav-contact:hover { background:var(--green); }
+    .hero { background:var(--dark); color:white; position:relative; overflow:hidden; }
+    .hero::after { content:""; position:absolute; inset:0; pointer-events:none; background-image:radial-gradient(circle at 4px 4px,rgba(255,255,255,.06) 1px,transparent 1.2px); background-size:42px 42px; opacity:.6; }
+    .hero-grid { min-height:545px; display:grid; grid-template-columns:1fr 1.02fr; align-items:center; gap:28px; position:relative; z-index:1; }
+    .hero-copy { padding:78px 0 84px; }
+    .eyebrow { font-size:.72rem; font-weight:850; text-transform:uppercase; letter-spacing:.18em; }
+    .hero .eyebrow { color:#ffcd72; }
+    h1,h2,h3,p { margin-top:0; }
+    h1 { font-size:clamp(2.75rem,5.7vw,5.25rem); line-height:1.055; letter-spacing:-.052em; max-width:660px; margin:18px 0 22px; font-weight:850; }
+    h1 em { font-family:Georgia,"Times New Roman",serif; font-weight:500; color:var(--gold); font-style:italic; letter-spacing:-.052em; }
+    .lead { color:#d8e4e3; font-size:1.09rem; max-width:520px; line-height:1.7; }
+    .hero-actions { display:flex; gap:12px; margin-top:30px; flex-wrap:wrap; }
+    .button { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:47px; padding:12px 20px; border-radius:8px; font-size:.9rem; font-weight:850; text-decoration:none; transition:transform .2s, background .2s, box-shadow .2s; }
+    .button:hover { transform:translateY(-2px); }
+    .button.yellow { background:var(--gold); color:var(--deep); }
+    .button.yellow:hover { background:#ffd184; }
+    .button.outline { border:1px solid #85a39f; color:#fff; }
+    .button.outline:hover { background:rgba(255,255,255,.12); }
+    .button.green { background:var(--green); color:white; }
+    .button.green:hover { background:#184e3f; }
+    .button.navy { background:var(--dark); color:white; }
+    .button.navy:hover { background:#244c5f; }
+    .hero-note { display:flex; align-items:center; gap:12px; margin-top:31px; color:#c3d3cf; font-size:.79rem; font-weight:550; }
+    .hero-note span:first-child { width:33px; height:1px; background:#d4b06c; }
+    .hero-art { align-self:end; margin:0 -50px 0 -25px; line-height:0; }
+    .hero-art svg { display:block; width:100%; height:auto; max-height:560px; }
+    .section { padding:85px 0; }
+    .section-head { margin:0 0 33px; }
+    .section-head .eyebrow { color:var(--green); margin-bottom:13px; }
+    h2 { font-size:clamp(2rem,3.2vw,3.25rem); letter-spacing:-.045em; line-height:1.15; margin-bottom:12px; }
+    .section-description { max-width:660px; color:var(--quiet); font-size:1.06rem; }
+    .programs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+    .program { background:#fff; border:1px solid var(--border); border-radius:16px; overflow:hidden; box-shadow:0 8px 30px rgba(18,48,63,.04); }
+    .program-banner { height:138px; display:flex; padding:24px 30px; justify-content:space-between; align-items:start; position:relative; overflow:hidden; }
+    .program.pack .program-banner { background:#dfebdc; }
+    .program.troop .program-banner { background:#dce7eb; }
+    .program-banner .badge { border:1px solid rgba(20,46,59,.22); font-size:.71rem; font-weight:850; letter-spacing:.11em; padding:8px 12px; border-radius:20px; position:relative; z-index:2; text-transform:uppercase; background:rgba(255,255,255,.45); }
+    .program-icon { position:absolute; right:25px; bottom:-21px; width:180px; height:135px; opacity:.9; }
+    .program-body { padding:28px 30px 30px; }
+    .program-body h3 { font-size:1.67rem; letter-spacing:-.038em; line-height:1.2; margin-bottom:8px; }
+    .program-tagline { font-family:Georgia,"Times New Roman",serif; color:var(--green); font-size:1.08rem; font-style:italic; margin-bottom:12px; }
+    .program-desc { color:#50616a; line-height:1.65; min-height:78px; margin-bottom:19px; }
+    .program-list { padding:0; margin:0 0 25px; list-style:none; display:grid; gap:10px; color:#243e47; font-size:.91rem; }
+    .program-list li { display:flex; align-items:baseline; gap:10px; }
+    .program-list li::before { content:"✓"; color:var(--green); font-weight:900; }
+    .program-actions { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:17px; }
+    .program-links { font-size:.88rem; display:flex; flex-wrap:wrap; gap:15px; font-weight:700; color:var(--green); }
+    .program-links a:hover { color:var(--ink); }
+    .experience { background:var(--cream); padding:80px 0 85px; }
+    .experience-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:17px; }
+    .experience-card { background:#fff; border-radius:13px; padding:27px 23px 23px; border:1px solid #e3e4da; }
+    .experience-icon { display:grid; place-items:center; width:52px; height:52px; border-radius:14px; margin-bottom:19px; background:#e7efe9; color:var(--green); }
+    .experience-icon svg { width:27px; height:27px; stroke-width:1.7; }
+    .experience-card h3 { font-size:1.06rem; letter-spacing:-.025em; margin-bottom:9px; }
+    .experience-card p { margin:0; color:#607078; font-size:.91rem; }
+    .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:34px; }
+    .step { display:flex; gap:15px; align-items:flex-start; }
+    .step-num { width:42px; height:42px; flex:none; border:1px solid #d6ddda; border-radius:50%; display:grid; place-items:center; color:var(--green); font-weight:900; font-size:.9rem; }
+    .step h3 { font-size:1.1rem; margin:1px 0 6px; letter-spacing:-.02em; }
+    .step p { margin:0; font-size:.93rem; color:var(--quiet); }
+    .faq { background:#fff; border-radius:18px; margin-top:52px; padding:28px 32px; border:1px solid var(--border); }
+    .faq h3 { font-size:1.28rem; margin-bottom:9px; }
+    details { border-top:1px solid #e8eae5; padding:15px 0; }
+    details:first-of-type { border-top:none; }
+    summary { cursor:pointer; font-weight:750; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    summary::-webkit-details-marker { display:none; }
+    summary::after { content:"+"; color:var(--green); font-size:1.35rem; font-weight:500; }
+    details[open] summary::after { content:"−"; }
+    details p { margin:11px 32px 0 0; color:#546b72; font-size:.94rem; }
+    .contact-section { padding:15px 0 80px; }
+    .contact-panel { background:var(--green); color:white; border-radius:18px; padding:49px 52px; position:relative; overflow:hidden; display:flex; align-items:center; justify-content:space-between; gap:30px; }
+    .contact-panel::before { content:""; position:absolute; width:390px; height:390px; border:1px solid rgba(255,255,255,.15); border-radius:50%; right:-120px; top:-200px; box-shadow:0 0 0 75px rgba(255,255,255,.035),0 0 0 155px rgba(255,255,255,.025); }
+    .contact-panel > * { position:relative; z-index:1; }
+    .contact-panel .eyebrow { color:#ffda95; margin-bottom:11px; }
+    .contact-panel h2 { font-size:clamp(1.8rem,3vw,2.9rem); max-width:580px; margin-bottom:11px; }
+    .contact-panel p { max-width:540px; margin:0; color:#d9e7dd; }
+    .contact-ctas { display:flex; gap:11px; flex-wrap:wrap; flex:none; }
+    .contact-ctas .button { min-width:125px; }
+    footer { background:var(--deep); color:#c9d9d7; padding:32px 0; }
+    footer .wrap { display:flex; justify-content:space-between; gap:16px; align-items:center; flex-wrap:wrap; }
+    footer strong { color:white; }
+    footer p { font-size:.84rem; margin:4px 0 0; }
+    .footer-right { font-size:.83rem; text-align:right; }
+    .footer-right a { color:#f4cc7e; text-decoration:none; }
+    .footer-right a:hover { text-decoration:underline; }
+    @media (max-width:1030px) { .hero-grid { min-height:0; } .hero-art { margin-right:-70px; } .contact-panel { align-items:flex-start; flex-direction:column; } .experience-grid { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:760px) { .wrap { width:min(100% - 32px,1150px); } .topbar .wrap { justify-content:center; } .topbar .top-contact { display:none; } .header .wrap { padding-block:12px; } .nav { gap:14px; } .nav>a:not(.nav-contact) { display:none; } .brand-wordmark strong { font-size:1.02rem; } .brand-wordmark span { font-size:.55rem; } .nav-contact { padding:9px 13px; font-size:.78rem; } .hero-grid { grid-template-columns:1fr; gap:0; } .hero-copy { padding:58px 0 12px; } h1 { font-size:clamp(2.8rem,10vw,4.2rem); max-width:570px; } .lead { font-size:1rem; } .hero-art { margin:0 -36px -12px; max-width:690px; justify-self:center; width:calc(100% + 72px); } .hero-art svg { max-height:350px; } .section { padding:60px 0; } .programs { grid-template-columns:1fr; } .program-desc { min-height:0; } .experience { padding:60px 0; } .steps { grid-template-columns:1fr; } .contact-section { padding:0 0 55px; } .contact-panel { padding:35px 28px; } .footer-right { text-align:left; } }
+    @media (max-width:430px) { .brand-mark { width:38px; height:38px; border-radius:11px; } .brand-wordmark strong { font-size:.95rem; } .nav-contact { font-size:.75rem; } .experience-grid { grid-template-columns:1fr; } .program-banner { height:100px; } .program-body { padding:24px 22px 26px; } .program-body h3 { font-size:1.5rem; } .contact-ctas { width:100%; } .contact-ctas .button { width:100%; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .button { transition:none; } .button:hover { transform:none; } }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header class="hero">
-      <div class="row" role="img" aria-label="Shield logo placeholder">
-        <div class="logo-shield" aria-hidden="true">
-          <svg class="fleur" viewBox="0 0 100 100" role="img" aria-label="Fleur-de-lis">
-            <g fill="#ffffff" fill-opacity="0.95">
-              <circle cx="50" cy="28" r="14"/>
-              <circle cx="30" cy="50" r="12"/>
-              <circle cx="70" cy="50" r="12"/>
-              <rect x="46" y="50" width="8" height="22" rx="3"/>
-              <path d="M50 45 L42 55 L58 55 Z"/>
-            </g>
-          </svg>
-        </div>
+  <div class="topbar"><div class="wrap"><span>PROUDLY BASED AT HOLY ROSARY · EVANSVILLE, INDIANA</span><a class="top-contact" href="mailto:pack@scouts312.org">Questions? Say hello ↗</a></div></div>
+  <header class="header"><div class="wrap">
+    <a class="brand" href="#top" aria-label="Scouting at Holy Rosary, home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="11" stroke="currentColor" stroke-width="1.8"/><path d="M20.5 11.5 18.3 18.2 11.5 20.5l2.2-6.8 6.8-2.2Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7"/><path d="M16 2v3M16 27v3M2 16h3M27 16h3" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      <span class="brand-wordmark"><strong>Scouting 312</strong><span>PACK &amp; TROOP · HOLY ROSARY</span></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation"><a href="#programs">Our programs</a><a href="#adventures">What we do</a><a href="#questions">Questions</a><a class="nav-contact" href="#connect">Get in touch ↗</a></nav>
+  </div></header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title"><div class="wrap hero-grid">
+      <div class="hero-copy"><div class="eyebrow">Welcome to your next chapter</div><h1 id="hero-title">Big adventures.<br><em>Right here</em> in Evansville.</h1><p class="lead">New skills. Good friends. Stories to tell for years. Scouting at Holy Rosary helps young people grow through hands-on adventure, teamwork, and service.</p>
+        <div class="hero-actions"><a class="button yellow" href="#programs">Find your program <span aria-hidden="true">↗</span></a><a class="button outline" href="mailto:pack@scouts312.org?subject=Question%20about%20Scouting%20312">Ask a question <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-note"><span aria-hidden="true"></span>Two programs · Kindergarten through grade 12 · One Scouting community</div>
       </div>
-      <h1 class="title">Troop &amp; Pack 312</h1>
-      <p class="subtitle">Holy Rosary · Evansville, Indiana</p>
-      <div class="pillbar" aria-label="Program badges">
-        <span class="pill" title="Cub Scout Pack 312">Pack 312</span>
-        <span class="pill" title="Scouting America Troop 312">Troop 312</span>
-        <span class="pill" title="Holy Rosary Catholic Church">Holy Rosary</span>
+      <div class="hero-art" role="img" aria-label="Illustration of a sun rising over wooded hills, with a tent and winding trail">
+        <svg viewBox="0 0 640 550" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><linearGradient id="hills" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#689185"/><stop offset="1" stop-color="#3d6d63"/></linearGradient></defs>
+          <circle cx="398" cy="167" r="89" fill="#f0ba5b"/><circle cx="398" cy="167" r="116" fill="none" stroke="#b78d4b" stroke-width="1.2" opacity=".4"/>
+          <path d="M43 248 165 123l74 78 53-56 152 151 77-79 122 128v185H0V294Z" fill="#75958b" opacity=".75"/>
+          <path d="M-25 368 105 258l79 74 138-132 145 152 84-82 130 123V590H-25Z" fill="url(#hills)"/>
+          <path d="M-18 412 125 340 211 387 339 290l111 95 88-51 132 82V579H-18Z" fill="#305f56"/>
+          <path d="M-5 464Q141 381 260 439T657 399V571H-5Z" fill="#234e46"/>
+          <path d="M-25 516Q163 455 325 492T671 448V580H-25Z" fill="#143d3d"/>
+          <g stroke="#d4e2d6" stroke-width="1.6" opacity=".3"><path d="m85 179 29-19M104 201l20-17M527 155l19 22M502 130l13 16"/></g>
+          <path d="M273 553Q287 509 342 490T461 462" fill="none" stroke="#e7bd72" stroke-width="22" opacity=".74" stroke-linecap="round"/>
+          <path d="M272 553Q287 509 342 490T461 462" fill="none" stroke="#f9e0a2" stroke-width="3" opacity=".65" stroke-linecap="round" stroke-dasharray="2 15"/>
+          <g fill="#0d3135"><path d="m46 404 26-66 26 66h-14l22 51H38l21-51Z"/><rect x="68" y="453" width="8" height="34"/><path d="m126 427 22-53 22 53h-13l19 43h-58l18-43Z"/><rect x="144" y="468" width="8" height="30"/><path d="m554 390 27-72 27 72h-16l26 66h-78l26-66Z"/><rect x="577" y="451" width="9" height="55"/><path d="m499 429 18-45 18 45h-12l19 41h-50l16-41Z"/><rect x="515" y="467" width="7" height="34"/></g>
+          <g transform="translate(369 406)"><path d="m0 83 57-80 64 80H0Z" fill="#e8ac53"/><path d="m57 3 55 80H63L57 3Z" fill="#b7773e"/><path d="m57 3 6 80H52l5-80Z" fill="#e6d5aa"/><path d="m64 83 20-42 28 42H64Z" fill="#233f42"/><path d="m6 83 51-80 2 80H6Z" fill="#f5c979" opacity=".4"/></g>
+          <g fill="#f7dfb1" opacity=".65"><circle cx="182" cy="83" r="2"/><circle cx="245" cy="119" r="1.6"/><circle cx="535" cy="77" r="1.8"/></g>
+        </svg>
       </div>
-    </header>
-
-    <main class="grid" aria-label="Units">
-      <!-- Pack Card -->
-      <section class="card" aria-labelledby="pack-h">
-        <div class="row">
-          <h2 id="pack-h">Cub Scout Pack 312</h2>
-          <span class="badge" aria-label="Grades K–5">K–5</span>
-        </div>
-        <p class="meta">Family Scouting for grades K–5. Join events, adventures, and service with Pack 312.</p>
-        <div class="actions">
-          <a class="btn primary" href="https://beascout.scouting.org/list/?zip=47715&amp;program%5B%5D=pack&amp;unitID=242241" target="_blank" rel="noopener noreferrer" aria-label="Apply to Pack 312 on BeAScout">
-            <!-- SVG icon: compass -->
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm3.6 6.4-1.9 5.1a1 1 0 0 1-.6.6l-5.1 1.9 1.9-5.1a1 1 0 0 1 .6-.6l5.1-1.9Z" stroke="#fff" stroke-width="1.5"/></svg>
-            Apply to Pack 312
-          </a>
-          <a class="btn" href="https://www.facebook.com/cubscoutpack312EvansvilleIN" target="_blank" rel="noopener noreferrer" aria-label="Pack 312 on Facebook">
-            <!-- SVG icon: facebook -->
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.3.2 2.3.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.5V12h2.7l-.4 2.9h-2.3v7C18.9 22 22 17.5 22 12Z"/></svg>
-            Facebook (Pack)
-          </a>
-          <a class="btn" href="mailto:pack@scouts312.org" aria-label="Email Pack 312">✉️ Email: pack@scouts312.org</a>
-        </div>
-      </section>
-
-      <!-- Troop Card -->
-      <section class="card" aria-labelledby="troop-h">
-        <div class="row">
-          <h2 id="troop-h">Troop 312</h2>
-          <span class="badge" aria-label="Grades 6–12">6–12</span>
-        </div>
-        <p class="meta">Scouts BSA for grades 6–12. Leadership, outdoor skills, service, and high-adventure.</p>
-        <div class="actions">
-          <a class="btn primary" href="https://beascout.scouting.org/list/?zip=47715&amp;program%5B0%5D=scoutsBSA&amp;scoutsBSAFilter=all&amp;miles=10&amp;unitID=276038" target="_blank" rel="noopener noreferrer" aria-label="Apply to Troop 312 on BeAScout">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm3.6 6.4-1.9 5.1a1 1 0 0 1-.6.6l-5.1 1.9 1.9-5.1a1 1 0 0 1 .6-.6l5.1-1.9Z" stroke="#fff" stroke-width="1.5"/></svg>
-            Apply to Troop 312
-          </a>
-          <a class="btn" href="https://www.facebook.com/Troop312/" target="_blank" rel="noopener noreferrer" aria-label="Troop 312 on Facebook">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.3.2 2.3.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.5V12h2.7l-.4 2.9h-2.3v7C18.9 22 22 17.5 22 12Z"/></svg>
-            Facebook (Troop)
-          </a>
-          <a class="btn" href="mailto:troop@scouts312.org" aria-label="Email Troop 312">✉️ Email: troop@scouts312.org</a>
-        </div>
-      </section>
-    </main>
-
-    <div class="sep" role="presentation"></div>
-
-    <section class="card" aria-labelledby="about-h">
-      <h2 id="about-h">About</h2>
-      <p class="meta">Pack 312 (K–5) and Troop 312 (6–12) are parish-sponsored Scouting units at Holy Rosary, serving families across Evansville.</p>
-
-    </section>
-
-    <footer class="footer">
-      <div class="small">An official program of Holy Rosary Catholic Church (Evansville, IN)</div>
-      <div class="small">© <span id="yr"></span> Troop &amp; Pack 312 · scouts312.org</div>
-    </footer>
-  </div>
-  <script>
-    // Update year
-    document.getElementById('yr').textContent = new Date().getFullYear();
-    // Optional: small helper to copy emails if desired later
-  </script>
+    </div></section>
+    <section class="section" id="programs" aria-labelledby="programs-title"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Find your place</div><h2 id="programs-title">Two paths. One Scouting family.</h2><p class="section-description">Every age brings new adventures. Choose the program that fits your Scout and connect directly with its leaders.</p></div>
+      <div class="programs">
+        <article class="program pack" aria-labelledby="pack-title"><div class="program-banner"><span class="badge">GRADES K–5</span><svg class="program-icon" viewBox="0 0 170 125" fill="none" aria-hidden="true"><circle cx="116" cy="35" r="27" fill="#f4c47d"/><path d="M0 102 41 50l33 39 30-32 66 68H0Z" fill="#80aa8c"/><path d="M19 111 64 62l42 49H19Z" fill="#44846d"/><path d="m118 107 18-50 17 50h-10l18 30h-48l17-30Z" fill="#286150"/></svg></div>
+          <div class="program-body"><h3 id="pack-title">Cub Scout Pack 312</h3><p class="program-tagline">Big discoveries for young explorers.</p><p class="program-desc">A family-centered introduction to Scouting, with age-based dens, creative challenges, and memorable activities.</p>
+            <ul class="program-list"><li>Pinewood Derby, raingutter regatta &amp; hands-on projects</li><li>Outdoor adventures, games &amp; community service</li><li>Friendship, confidence &amp; learning by doing</li></ul>
+            <div class="program-actions"><a class="button green" href="https://beascout.scouting.org/list/?zip=47715&amp;program%5B%5D=pack&amp;unitID=242241" target="_blank" rel="noopener noreferrer">Join Pack 312 ↗</a></div>
+            <div class="program-links"><a href="https://www.facebook.com/cubscoutpack312EvansvilleIN" target="_blank" rel="noopener noreferrer">Pack Facebook ↗</a><a href="mailto:pack@scouts312.org">Email pack leaders ↗</a></div>
+          </div>
+        </article>
+        <article class="program troop" aria-labelledby="troop-title"><div class="program-banner"><span class="badge">GRADES 6–12</span><svg class="program-icon" viewBox="0 0 170 125" fill="none" aria-hidden="true"><circle cx="118" cy="34" r="26" fill="#f4c47d"/><path d="M0 111 57 32l44 54 29-35 62 74H0Z" fill="#9fb6bd"/><path d="m31 113 57-62 67 74H24Z" fill="#5d8791"/><path d="m81 105 17-50 18 50h-9l17 31H73l17-31Z" fill="#2a6069"/></svg></div>
+          <div class="program-body"><h3 id="troop-title">Troop 312</h3><p class="program-tagline">More independence. Bigger horizons.</p><p class="program-desc">For older youth ready to build outdoor skills, take on responsibility, and grow as leaders alongside their peers.</p>
+            <ul class="program-list"><li>Camping, hiking &amp; outdoor skills</li><li>Leadership, teamwork &amp; problem-solving</li><li>Community service &amp; new challenges</li></ul>
+            <div class="program-actions"><a class="button navy" href="https://beascout.scouting.org/list/?zip=47715&amp;program%5B0%5D=scoutsBSA&amp;scoutsBSAFilter=all&amp;miles=10&amp;unitID=276038" target="_blank" rel="noopener noreferrer">Join Troop 312 ↗</a></div>
+            <div class="program-links"><a href="https://www.facebook.com/Troop312/" target="_blank" rel="noopener noreferrer">Troop Facebook ↗</a><a href="mailto:troop@scouts312.org">Email troop leaders ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </div></section>
+    <section class="experience" id="adventures" aria-labelledby="adventures-title"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">More than meetings</div><h2 id="adventures-title">The kind of moments kids remember.</h2><p class="section-description">Scouting is built around getting involved, trying new things, and discovering what you're capable of.</p></div>
+      <div class="experience-grid">
+        <div class="experience-card"><div class="experience-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14l-2-5H7l-2 5Z"/><circle cx="8" cy="18" r="2"/><circle cx="16" cy="18" r="2"/><path d="M10 12V8l4-2v6M4 8h3"/></svg></div><h3>Build &amp; race</h3><p>Make, test, improve, and cheer each other on—especially at derby and regatta time.</p></div>
+        <div class="experience-card"><div class="experience-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 7 10h-4l5 7H4l5-7H5l7-10Z"/><path d="M12 19v3"/></svg></div><h3>Get outdoors</h3><p>Find adventure outside through nature, hikes, camping, and new skills.</p></div>
+        <div class="experience-card"><div class="experience-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-4.6-9.5-10.2C1.2 6 4.4 3 8 4.5c1.9.8 3 2.2 4 3.5 1-1.3 2.1-2.7 4-3.5 3.6-1.5 6.8 1.5 5.5 6.3C20 16.4 12 21 12 21Z"/></svg></div><h3>Serve together</h3><p>Learn that being part of a community means showing up and helping others.</p></div>
+        <div class="experience-card"><div class="experience-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2"/><path d="M3 21v-2a6 6 0 0 1 12 0v2H3Zm12-9a5 5 0 0 1 6 5v4h-4"/></svg></div><h3>Grow &amp; belong</h3><p>Practice leadership, teamwork, and doing your best with friends by your side.</p></div>
+      </div>
+    </div></section>
+    <section class="section" id="questions" aria-labelledby="questions-title"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Getting started is easy</div><h2 id="questions-title">Curious? Come see what it's about.</h2><p class="section-description">You don't have to know anything about Scouting to reach out. We'll help you find the right starting point.</p></div>
+      <div class="steps"><div class="step"><div class="step-num">01</div><div><h3>Find your program</h3><p>Cub Scouts is for grades K–5; Troop 312 serves grades 6–12.</p></div></div><div class="step"><div class="step-num">02</div><div><h3>Say hello</h3><p>Contact the leaders to ask questions and find out about the next opportunity to visit.</p></div></div><div class="step"><div class="step-num">03</div><div><h3>Jump in</h3><p>Apply online when you're ready. New adventures—and new friends—are waiting.</p></div></div></div>
+      <div class="faq"><h3>Good questions to ask</h3>
+        <details><summary>Does my family need to attend Holy Rosary?</summary><p>Pack and Troop 312 are based at Holy Rosary and welcome inquiries from families throughout the Evansville area. Reach out to the unit leaders to find the right fit.</p></details>
+        <details><summary>Can we learn more before applying?</summary><p>Absolutely—email the Pack or Troop leaders. They can answer questions and tell you when and how to meet the group.</p></details>
+        <details><summary>Where do the Scouts meet?</summary><p>Our Scouting community is based at Holy Rosary Catholic Church, 1301 S. Green River Road, Evansville, IN 47715. Confirm the specific location and time for your next event with the unit leaders.</p></details>
+        <details><summary>What about costs, uniforms, or supplies?</summary><p>Costs and equipment needs vary by program and year. Ask the unit leaders for the current details before you join.</p></details>
+      </div>
+    </div></section>
+    <section class="contact-section" id="connect" aria-labelledby="connect-title"><div class="wrap"><div class="contact-panel"><div><div class="eyebrow">Your invitation to adventure</div><h2 id="connect-title">A simple hello can start something big.</h2><p>We're based at Holy Rosary in Evansville. Tell us your Scout's grade and we'll help you connect with the right program.</p></div><div class="contact-ctas"><a class="button yellow" href="mailto:pack@scouts312.org?subject=Interested%20in%20Cub%20Scout%20Pack%20312">Email the Pack ↗</a><a class="button outline" href="mailto:troop@scouts312.org?subject=Interested%20in%20Troop%20312">Email the Troop ↗</a></div></div></div></section>
+  </main>
+  <footer><div class="wrap"><div><strong>Scouting 312 · Holy Rosary</strong><p>Evansville, Indiana · Cub Scout Pack 312 &amp; Troop 312</p></div><div class="footer-right"><div><a href="mailto:pack@scouts312.org">Pack contact</a> · <a href="mailto:troop@scouts312.org">Troop contact</a></div><div>© <span id="year">2026</span> Pack &amp; Troop 312</div></div></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
